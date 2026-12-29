@@ -30,7 +30,7 @@ The 32-app run used Chromium at desktop and phone sizes plus Firefox and WebKit 
 
 ## 04 · 48 AI Studio
 
-For Jane V8, each of three machines reported 100 passing checks. A deliberately faulty result with 99 passes was rejected. The interactive page contains a silent excerpt from the original. The MP4 inspector demonstrates a separate deliverable check using ffprobe. It compares dimensions, stream counts, codecs, frame rate, frame count and duration.
+For Jane V8, each of three machines reported 100 passing checks. A deliberately faulty result with 99 passes was rejected. The interactive page now plays a separate [full-length Jane export](jane.md). The MP4 inspector demonstrates a separate deliverable check using ffprobe. It compares dimensions, stream counts, codecs, frame rate, frame count and duration.
 
 ## 05 · SoundSphere Infinity
 
@@ -40,4 +40,4 @@ The development comparison used 411 qualifying one-second windows. Pooled 95th-p
 
 ## Credits
 
-Jamie Wigg, 48 AI. The portfolio embeds Space Grotesk under the [SIL Open Font License](Space-Grotesk-OFL.txt). Its short silent excerpt features Jane, an AI presenter. The technical demonstrations are designed for offline review.
+Jamie Wigg, 48 AI. The portfolio embeds Space Grotesk under the [SIL Open Font License](Space-Grotesk-OFL.txt). Jane is an AI presenter. The media folder includes the full video, a poster and English captions. The technical demonstrations are designed for offline review.

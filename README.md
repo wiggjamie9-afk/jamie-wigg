@@ -8,6 +8,12 @@ I build practical software for small businesses. I use Python, browser automatio
 
 ![Jamie Wigg, founder of 48 AI, with a four-leaf wireframe illustration](docs/portfolio.jpg)
 
+## Meet Jane · 30 seconds
+
+[Watch Jane with captions](https://jamiewiggautomation.au/portfolio/#studio) · [Open the MP4](media/Jane-48AI-30s.mp4) · [Read the export measurements](docs/jane.md)
+
+Jane, the 48 AI presenter, introduces Tommy’s earlier app testing trial. I used a software encoder to reduce the finished video from 18.2 MB to 3.6 MB. Three exports on my Mac took a median of 6.01 seconds and produced identical files.
+
 ## Try the work
 
 Clone just this showcase branch or [download the ZIP](https://github.com/wiggjamie9-afk/jamie-wigg/archive/refs/heads/48ai-showcase.zip).
@@ -17,7 +23,7 @@ git clone --depth 1 --single-branch --branch 48ai-showcase https://github.com/wi
 cd 48ai-showcase
 ```
 
-Open **index.html** in a current browser. It includes the graphics, a silent Jane clip, a scheduling experiment and controls for replaying failures. The file runs offline.
+Open **index.html** in a current browser. It includes the graphics, the full Jane film with sound, a scheduling experiment and controls for replaying failures. Keep the media folder beside the HTML file for offline playback.
 
 Run the Python examples from the repository root with Python 3.11 or newer. The core examples use only the standard library.
 
@@ -31,7 +37,7 @@ python3 -m unittest discover -v
 | Terry Radar | [Decision rules and SQLite history](showcase/terry.py) | A replay of two digests found eight repeated rows and five distinct articles among 20 visible entries. |
 | AI9 Trinity | [Scheduler comparison](showcase/scheduling.py) | The candidate reduced simulated completion time by 2.77% across 36 paired cases. I held the change because it missed the 5% target. |
 | Tommy Titan | [Coverage checks](showcase/matrix.py) | 128 browser checks across 32 apps passed in a scoped rerun. Try the included failure case. |
-| 48 AI Studio | [MP4 inspector](showcase/studio.py) | Three machines checked a 30-second Jane video. A test report containing a failed check was rejected. |
+| 48 AI Studio | [MP4 inspector](showcase/studio.py) | [Three CPU exports](docs/jane.md) produced identical 900-frame files with audio. |
 | SoundSphere Infinity | [Stereo cancellation measurement](showcase/mono.py) | In four recordings the new effect reduced 95th-percentile extra mono loss on three tracks. The duet regressed. |
 
 ## Check the accompanying video
