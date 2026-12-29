@@ -1,123 +1,53 @@
-# RHYTHMIX & STARLIGHTMIX
+# Jamie Wigg · 48 AI
 
-## 🎬 STARLIGHTMIX Studio — AI Music Videos with Free LLM Captions
+**AI systems and automation developer** · Perth, Western Australia · UTC+8 · Available for remote roles and contracts
 
-**Generate AI music videos with zero-cost metadata.** Every video gets captions + metadata for free using aggregated free LLM tiers (Groq, Gemini, Mistral, +13 more). Intelligent fallback to Claude for complex reasoning tasks.
+I build practical software for small businesses. I use Python, browser automation and media tools to make repetitive work easier to check. These five projects show how I handle ambiguous input, test failure paths and decide whether a change is worth releasing.
 
-### Typical Studio usage (per video):
-✅ Caption + metadata = **$0** (free tier)  
-✅ UI shows: **"You saved $0.02!"**  
-✅ User can copy or download results
+[Open the live portfolio](https://jamiewiggautomation.au/portfolio/) · [Watch the 65-second résumé](https://jamiewiggautomation.au/portfolio/#resume) · [Email Jamie](mailto:wiggjamie9@gmail.com) · [Interactive portfolio source](index.html) · [Engineering notes](docs/decisions.md)
 
-### Monthly savings (50 videos):
+![Jamie Wigg, founder of 48 AI, with a four-leaf wireframe illustration](docs/portfolio.jpg)
+
+## Try the work
+
+Clone just this showcase branch or [download the ZIP](https://github.com/wiggjamie9-afk/jamie-wigg/archive/refs/heads/48ai-showcase.zip).
+
+```sh
+git clone --depth 1 --single-branch --branch 48ai-showcase https://github.com/wiggjamie9-afk/jamie-wigg.git 48ai-showcase
+cd 48ai-showcase
 ```
-$0.02 × 50 = ~$1/month vs. Claude API: ~$50-100/month
-Savings: 99.8% ✅
+
+Open **index.html** in a current browser. It includes the graphics, a silent Jane clip, a scheduling experiment and controls for replaying failures. The file runs offline.
+
+Run the Python examples from the repository root with Python 3.11 or newer. The core examples use only the standard library.
+
+```sh
+python3 -m showcase
+python3 -m unittest discover -v
 ```
 
-**→ [STARLIGHTMIX Studio](studio/) · [Quick Start API](QUICK-START-API.md) · [Cost Savings Analysis](COST-SAVINGS.md) · [Setup Guide](FREELLMAPI.md)**
-
----
-
-## 🎵 RHYTHMIX — Promo Videos
-
-> ⚠️ **Read this before posting:** the three "promo" cuts below contain copy from the landing-page drafts in this repo — fictional metrics ("4,800+ creators", "3.2M samples"), invented testimonials, and a `$149` lifetime offer pointing at a domain that may not exist. Do not publish them as-is unless every claim is verifiable. The **`teaser-coming-soon.mp4`** at the top is the only safe-to-publish cut today — pure brand reveal, no claims, "join the waitlist".
-
----
-
-## ✅ Safe to publish — RHYTHMIX teaser (coming soon)
-
-No metrics, no testimonials, no pricing — brand reveal + "join the waitlist for launch". Use this until the product, stats, and pricing are real.
-
-### 60-second cut · long form
-
-5-scene narrative: hook → 4 pillars → 3-step process → audience → waitlist CTA.
-
-**📝 Voiceover script: [SCRIPT.md](SCRIPT.md)** — timed scene-by-scene, ready to record in your own voice.
-
-#### 🔊 With AI voiceover — pick a voice
-
-| Voice | Style | File |
+| Project | Code to inspect | Evidence from my project |
 |---|---|---|
-| **Nova** (US 🇺🇸 female) | Warm, modern | [⬇ teaser-coming-soon-60s-with-voiceover.mp4](videos/teaser-coming-soon-60s-with-voiceover.mp4) |
-| **Adam** (US 🇺🇸 male) | Confident, friendly | [⬇ teaser-coming-soon-60s-adam.mp4](videos/teaser-coming-soon-60s-adam.mp4) |
-| **Michael** (US 🇺🇸 male) | Deeper, measured | [⬇ teaser-coming-soon-60s-michael.mp4](videos/teaser-coming-soon-60s-michael.mp4) |
-| **Emma** (UK 🇬🇧 female) | Crisp British | [⬇ teaser-coming-soon-60s-emma.mp4](videos/teaser-coming-soon-60s-emma.mp4) |
+| Terry Radar | [Decision rules and SQLite history](showcase/terry.py) | A replay of two digests found eight repeated rows and five distinct articles among 20 visible entries. |
+| AI9 Trinity | [Scheduler comparison](showcase/scheduling.py) | The candidate reduced simulated completion time by 2.77% across 36 paired cases. I held the change because it missed the 5% target. |
+| Tommy Titan | [Coverage checks](showcase/matrix.py) | 128 browser checks across 32 apps passed in a scoped rerun. Try the included failure case. |
+| 48 AI Studio | [MP4 inspector](showcase/studio.py) | Three machines checked a 30-second Jane video. A test report containing a failed check was rejected. |
+| SoundSphere Infinity | [Stereo cancellation measurement](showcase/mono.py) | In four recordings the new effect reduced 95th-percentile extra mono loss on three tracks. The duet regressed. |
 
-All four are 1080×1920 · 9:16 · 60s, each fitted to the video.
+## Check the accompanying video
 
-Preview links (tap to play in browser):
+Download the video résumé separately. With FFmpeg's ffprobe on your path, run the following command from the repository, replacing the path if necessary.
 
-- Nova: https://github.com/wiggjamie9-afk/jamie-wigg/raw/main/videos/teaser-coming-soon-60s-with-voiceover.mp4
-- Adam: https://github.com/wiggjamie9-afk/jamie-wigg/raw/main/videos/teaser-coming-soon-60s-adam.mp4
-- Michael: https://github.com/wiggjamie9-afk/jamie-wigg/raw/main/videos/teaser-coming-soon-60s-michael.mp4
-- Emma: https://github.com/wiggjamie9-afk/jamie-wigg/raw/main/videos/teaser-coming-soon-60s-emma.mp4
+```sh
+python3 -m showcase --video ../Jamie-Wigg-Video-Resume.mp4
+```
 
-#### 🔇 Silent (record your own voice over it)
+This checks the video contract and returns a nonzero exit status if it fails. It does not assess the quality of narration. The tests also work without the video.
 
-https://github.com/wiggjamie9-afk/jamie-wigg/raw/main/videos/teaser-coming-soon-60s.mp4
+## Scope
 
-**[⬇ Download teaser-coming-soon-60s.mp4](videos/teaser-coming-soon-60s.mp4)** &nbsp;·&nbsp; 1080×1920 · 9:16 · 60s &nbsp;·&nbsp; works on TikTok, Reels, YouTube Shorts (within Shorts' 60s limit), FB Stories
+I designed and directed these projects with AI-assisted development. This repository includes the Terry filter and four small, purpose-built examples of the techniques behind my projects. The examples use synthetic data and selected aggregate measurements. They do not contain my production services, credentials, customer records or personal email exports.
 
-### 32-second cut · short form
+The 25 tests in this repository cover the examples. The historical project results above come from separate test runs. Test automation is configured for GitHub Actions. No cloud run is required to inspect the work locally.
 
-https://github.com/wiggjamie9-afk/jamie-wigg/raw/main/videos/teaser-coming-soon.mp4
-
-**[⬇ Download teaser-coming-soon.mp4](videos/teaser-coming-soon.mp4)** &nbsp;·&nbsp; 1080×1920 · 9:16 · 32s
-
----
-
-## ⚠️ Promo cuts — needs review before publishing
-
-These three were built from the unverified landing-page copy. Use only after replacing fabricated stats and testimonials with real, substantiated content.
-
-### TikTok · Instagram Reels · YouTube Shorts · Facebook Stories
-
-https://github.com/wiggjamie9-afk/jamie-wigg/raw/main/videos/tiktok-reels-shorts.mp4
-
-**[⬇ Download tiktok-reels-shorts.mp4](videos/tiktok-reels-shorts.mp4)** &nbsp;·&nbsp; 1080×1920 · 9:16 · 32s
-
-### Instagram Feed · Facebook Feed
-
-https://github.com/wiggjamie9-afk/jamie-wigg/raw/main/videos/instagram-facebook.mp4
-
-**[⬇ Download instagram-facebook.mp4](videos/instagram-facebook.mp4)** &nbsp;·&nbsp; 1080×1080 · 1:1 · 32s
-
-### YouTube
-
-https://github.com/wiggjamie9-afk/jamie-wigg/raw/main/videos/youtube.mp4
-
-**[⬇ Download youtube.mp4](videos/youtube.mp4)** &nbsp;·&nbsp; 1920×1080 · 16:9 · 32s
-
----
-
-## How to save a video to your iPhone
-
-1. Tap a video above — it plays full-screen.
-2. Tap the **share** icon (square with arrow up).
-3. Tap **Save Video** — it goes to your **Photos** app.
-
-Then open Photos and upload to TikTok / Instagram / YouTube / Facebook.
-
----
-
-## Where to post each video
-
-| Video | Post to | Status |
-|---|---|---|
-| `teaser-coming-soon.mp4` | TikTok · Instagram Reels · YT Shorts · FB Stories | ✅ Safe to publish |
-| `tiktok-reels-shorts.mp4` | TikTok · Reels · Shorts · FB Stories | ⚠️ Replace fake metrics first |
-| `instagram-facebook.mp4` | Instagram Feed · Facebook Feed | ⚠️ Replace fake metrics first |
-| `youtube.mp4` | YouTube | ⚠️ Replace fake metrics first |
-
----
-
-## Source projects
-
-HyperFrames HTML composition source for each cut lives at the repo root:
-
-- `rhythmix-teaser/` — coming-soon teaser
-- `rhythmix-vertical/` — 9:16 promo
-- `rhythmix-square/` — 1:1 promo
-- `rhythmix-32s/` — 16:9 promo
-
+Created by Jamie Wigg · December 2026

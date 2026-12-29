@@ -1,53 +1,19 @@
-name: Tests
-
-on:
-  push:
-    branches: [claude/*, main]
-  pull_request:
-    branches: [main]
-
+name: Python examples
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
 jobs:
-  test:
+  examples:
     runs-on: ubuntu-latest
-    
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
     steps:
       - uses: actions/checkout@v4
-      
-      - uses: actions/setup-node@v4
         with:
-          node-version: 20
-          cache: 'npm'
-      
-      - name: Install dependencies
-        run: npm install
-      
-      - name: Run tests
-        run: npm test --if-present
-
-      - name: Type check
-        run: npm run type-check 2>/dev/null || echo "No type-check script"
-      
-      - name: Lint
-        run: npm run lint 2>/dev/null || echo "No lint script"
-
-  agent-builder:
-    runs-on: ubuntu-latest
-    
-    steps:
-      - uses: actions/checkout@v4
-      
-      - uses: actions/setup-node@v4
+          persist-credentials: false
+      - uses: actions/setup-python@v5
         with:
-          node-version: 20
-
-      - name: Install
-        run: cd agent-builder && npm install
-      
-      - name: Test
-        run: cd agent-builder && npm test
-      
-      - name: Lint
-        run: cd agent-builder && npm run lint
-      
-      - name: Build
-        run: cd agent-builder && npm run build
+          python-version: ${{ matrix.python-version }}
+      - run: python -m unittest discover -v
+      - run: python -m showcase
